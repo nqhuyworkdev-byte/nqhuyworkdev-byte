@@ -17,8 +17,6 @@
 
 <br/>
 
-**「 Keep coding. Keep learning. 」**
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0369A1,100:0F172A&height=75&section=footer" width="100%" />
 
 </div>
