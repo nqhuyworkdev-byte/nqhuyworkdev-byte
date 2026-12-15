@@ -1,104 +1,54 @@
-# 👋 Hi, I'm Quang Huy
+ 
+<div align="center">
 
-### 💻 Web Developer | IT Student
+# Hi, I'm Quang Huy 👋
 
-I'm a third-year Information Technology student passionate about software development, building practical applications, and exploring emerging technologies.
+### Full-Stack Developer | Java Developer | AI Enthusiast
 
-- 🎓 Currently studying Information Technology.
-- 💻 Focused on Web Development and Software Engineering.
-- 🤖 Exploring Artificial Intelligence and AI-powered applications.
-- 🎮 Interested in Game Development and interactive experiences.
-- 🚀 Learning by building real-world projects.
-- 📍 Vietnam
+Building practical applications with clean architecture, modern web technologies, and AI integration.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+Developer;Full-Stack+Web+Development;AI+Integration+%26+Automation;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-nqhuyworkdev--byte-181717?style=for-the-badge&logo=github)](https://github.com/nqhuyworkdev-byte)
+[![Email](https://img.shields.io/badge/Email-Contact-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nqhuywork.dev@gmail.com)
+
+</div>
 
 ---
+
+## 🚀 About Me
+
+- 🎓 IT Student passionate about software engineering.
+- 💻 Focused on **Java, Spring Boot, and Full-Stack Development**.
+- 🤖 Interested in AI integration and intelligent applications.
+- 🏗️ Exploring Clean Architecture, REST APIs, and system design.
+- 📈 Continuously improving through real-world projects.
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+**Languages**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Frameworks & Technologies
+**Frameworks & Tools**
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Database & Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+<div align="center">
 
-### 🏠 KMTHome — Room Rental Platform
+### 💡 Build. Learn. Improve. Repeat.
 
-A web platform developed for room rental business operations in Ho Chi Minh City.
+*Turning ideas into useful software.*
 
-- Room listings and property information.
-- Room search and filtering.
-- Rental management and administration.
-- Responsive user interface.
-
-**Technologies:** WordPress, PHP, MySQL, HTML, CSS, JavaScript.
-
----
-
-### 🤖 InsightAI — AI-Powered Learning Insights
-
-An AI-oriented learning platform evolved from an E-learning project, exploring how AI can support learning analytics and provide useful educational insights.
-
-**Focus:** Artificial Intelligence, Education Technology, Web Development.
-
----
-
-### 🌱 LoveFarmLife — Farming Simulation Game
-
-A farming simulation game project focused on interactive gameplay, game systems, and an engaging virtual farming experience.
-
-**Technologies:** Godot, GDScript.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nqhuyworkdev-byte&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-</p>
-
----
-
-## 🎯 Current Goals
-
-- Strengthen Full-Stack Web Development skills.
-- Improve Software Engineering and Database Design knowledge.
-- Explore AI integration in practical applications.
-- Build and maintain meaningful software projects.
-- Improve code quality, testing, and development workflows.
-
----
-
-## 🤝 Connect With Me
-
-- 📧 Email: [nqhuywork.dev@gmail.com](mailto:nqhuywork.dev@gmail.com)
-- 💻 GitHub: [@nqhuyworkdev-byte](https://github.com/nqhuyworkdev-byte)
-
----
-
-<p align="center">
-  <i>"Building ideas into reality, one project at a time."</i>
-</p>
+</div>
